@@ -19,6 +19,9 @@
 * Mechanical designing 
 * Engineering design
 * 3D modeling AUTODESK 
+* Electrical connections 
+## Time required to make this mechatronic  model 
+### Around 5-6 hour 
  
 ## REFERENCE:
 ### WEBSITE:(https://www.instructables.com/Mechanical-Cam-Toys/)
