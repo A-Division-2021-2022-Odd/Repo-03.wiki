@@ -1,6 +1,6 @@
 Hu# Team Information
-|Sl.No|StudentName|StudentUSN|RollNo|Email|
-|-----|-----------|----------|------|-----|	
+|Sl.No|Student Name|Student USN|RollNo|Email|
+|-----|------------|-----------|------|-----|	
 |1|Satwik B Nayak|01FE21BCV026|125|01fe21bcv026@kletech.ac.in|
 |2|Shivakumar M Banahatti|01FE21BCV010|109|O1fe21bcv010@kletech.ac.in|	
 |3|Ahamed Kazi|01FE21BME022|147|01fe21bme022@kletech.ac.in|
@@ -13,9 +13,8 @@ These modles are designed by various process that includes coding,mechatronics, 
 These modules have their own specific uses and mostly used in fields of entertainment and kinetics.Real world animals are represented as kinetic animals.
 
 ## NEED STATEMENT:
-KINETIC TOYS SYMBOLISES A MOVING ANIMALS.**`_
-***
-_`**
+KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
+
 |SI NO|PART NAME|MECHANISM/WORKING PRINCIPLE |
 |-----|---------|----------------------------|
  |1|BODY PARTS AND COVERING|GIVES PROPER SHAPE AND STRUCTURE|
