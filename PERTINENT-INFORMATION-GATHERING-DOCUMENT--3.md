@@ -12,3 +12,17 @@
 These modles are designed by various process that includes coding,mechatronics,planning etc.
 These modules have their own specific uses and mostly used in fields of entertainment and kinetics.Real world animals are represented as kinetic animals.
 
+## NEED STATEMENT:
+KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
+|SI NO|PROJECT NAME|ELECTONICAL COMPONENT|MECHANICAL COMPONENT|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
+|-----|------------|---------------------|--------------------|--------------------------------------|-----|
+ |1|
+ |2|
+ |3|
+ |4|
+ |5|
+
+
+
+
+
