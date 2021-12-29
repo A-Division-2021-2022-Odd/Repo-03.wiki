@@ -23,7 +23,8 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |5|REMOTE|TAKES INPUT |
  |6|GLUE|JOINS TWO PARTS|
 
-![](![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F484559241151355621%2F&psig=AOvVaw0LLZ5rKlU9MTBqM9_JZFvD&ust=1640889013284000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKDIoZHSifUCFQAAAAAdAAAAABAD))
+![IMAGE](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fe0%2Fc2%2F57%2Fe0c2571a50290ce8ebbc8860b598ab5a.gif&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F162903711493775718%2F&tbnid=Ec47CdIdvwtG0M&vet=12ahUKEwiru6TJ04n1AhUhDbcAHeHPDFcQMygEegUIARC8Ag..i&docid=tFgXYRgxj841xM&w=500&h=354&q=flying%20bird%20automata&hl=en-GB&client=ms-android-oppo-rvo2&ved=2ahUKEwiru6TJ04n1AhUhDbcAHeHPDFcQMygEegUIARC8Ag)
+ 
 ## EXTERNAL LINKS
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
