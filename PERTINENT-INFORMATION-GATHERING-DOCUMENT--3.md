@@ -24,6 +24,9 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |6|GLUE|JOINS TWO PARTS|
 
 
+## EXTERNAL LINKS
+https://youtu.be/RtX4c42an68
+https://youtu.be/ZkwgiLw8jQE
 
 
 
