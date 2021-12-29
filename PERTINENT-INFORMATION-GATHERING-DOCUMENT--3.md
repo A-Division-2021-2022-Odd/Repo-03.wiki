@@ -25,6 +25,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |6|GLUE|JOINS TWO PARTS|
 
 ### BIRD ANIMATION 
+![Image](https://www.google.com/search?q=flying+bird+automata&tbm=isch&hl=en-GB&tbs=itp:animated&client=ms-android-oppo-rvo2&prmd=ivsxn&sa=X&ved=2ahUKEwi1q7ic04n1AhUmk9gFHYnuAY4Q2p8EegQIARAl&biw=360&bih=668#imgrc=ufQ0xElJxSUAXM)
 
 ### CATTERPILLAR ANIMATION
 
@@ -33,7 +34,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
 * https://youtu.be/fUl4PJ-Ca2o
-
+* https://www.instructables.com/How-to-Make-Cardboard-Birds/
 
 
 
