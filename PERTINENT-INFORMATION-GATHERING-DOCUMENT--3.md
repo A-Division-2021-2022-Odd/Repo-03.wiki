@@ -14,13 +14,13 @@ These modules have their own specific uses and mostly used in fields of entertai
 
 ## NEED STATEMENT:
 KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
-|SI NO|PROJECT NAME|ELECTONICAL COMPONENT|MECHANICAL COMPONENT|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
-|-----|------------|---------------------|--------------------|--------------------------------------|-----|
- |1|
- |2|
- |3|
- |4|
- |5|
+|SI NO|PART NAME|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
+|-----|---------|--------------------------------------|-----|
+ |1|BODY PARTS AND COVERING|
+ |2|BATTERIES|RESPONSIBLE FOR MOTION THROUGH GENERATION OF ENERGY|
+ |3|MOTORS|RESPONSIBLE FOR MOVEMENT THROUGH ROTATION|
+ |4|LEGS|MOTION TAKES PLACE |
+ |5|REMOTE|TAKES INPUT AND HELPS FOR GENERATING OUTPUT|
 
 
 
