@@ -1,4 +1,4 @@
-# Team Information
+Hu# Team Information
 |Sl.No|StudentName|StudentUSN|RollNo|Email|
 |-----|-----------|----------|------|-----|	
 |1|Satwik B Nayak|01FE21BCV026|125|01fe21bcv026@kletech.ac.in|
@@ -13,7 +13,9 @@ These modles are designed by various process that includes coding,mechatronics, 
 These modules have their own specific uses and mostly used in fields of entertainment and kinetics.Real world animals are represented as kinetic animals.
 
 ## NEED STATEMENT:
-KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
+KINETIC TOYS SYMBOLISES A MOVING ANIMALS.**`_
+***
+_`**
 |SI NO|PART NAME|MECHANISM/WORKING PRINCIPLE |
 |-----|---------|----------------------------|
  |1|BODY PARTS AND COVERING|GIVES PROPER SHAPE AND STRUCTURE|
@@ -24,7 +26,6 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |6|GLUE|JOINS TWO PARTS|
 
 ### BIRD ANIMATION 
-![Image](https://pin.it/4T1otha)
 
 ### CATTERPILLAR ANIMATION
 
@@ -33,5 +34,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
 * https://youtu.be/fUl4PJ-Ca2o
+
+
 
 
