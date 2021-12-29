@@ -14,8 +14,8 @@ These modules have their own specific uses and mostly used in fields of entertai
 
 ## NEED STATEMENT:
 KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
-|SI NO|PART NAME|MECHANISM/WORKING PRINCIPLE |LINKS|
-|-----|---------|----------------------------|-----|
+|SI NO|PART NAME|MECHANISM/WORKING PRINCIPLE |
+|-----|---------|----------------------------|
  |1|BODY PARTS AND COVERING|GIVES PROPER SHAPE AND STRUCTURE|
  |2|BATTERIES|RESPONSIBLE FOR MOTION IN MODEL THROUGH GENERATION OF ENERGY|
  |3|MOTORS|RESPONSIBLE FOR MOTION IN PMODEL THROUGH ROTATION|
@@ -27,5 +27,5 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
 ## EXTERNAL LINKS
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
-![](https://images.app.goo.gl/CGEfMHRDn7RHwmrB6)
+
 
