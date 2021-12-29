@@ -1,0 +1,39 @@
+# CAM TOYS USE HAND POWERED MECHANISM
+|SL NO|COMPONENTS OR PARTS USED ELECTRONIC|COMPONENTOR PARTS USED MECHANICAL| LINKS|
+|-----|-----------------------------------|---------------------------------|------|
+|1||Sketch paper||
+|2||3D printer and filament ||
+|3||Craft material(cardstock,formsheet,markers,hotgum)|https://www.instructables.com/Mechanical-Cam-Toys/|
+|4||Flexible PVC tubing 1/4 inside diameter|
+|5||Wood dowels 1/4 diameter|
+
+## SKILLS PRACTICE
+* Analysis and abstract modeling
+* Mechanical designing 
+* Engineering design
+* 3D modeling AUTODESK 
+ 
+## REFERENCE:
+### WEBSITE:(https://www.instructables.com/Mechanical-Cam-Toys/)
+
+## Images
+![](https://imagizer.imageshack.com/img924/720/dt4g4B.gif)
+### figure 1.1 cam toys working model
+
+
+
+
+
+
+![](https://imagizer.imageshack.com/img923/8281/VyoL2c.gif)
+
+![](https://imagizer.imageshack.com/v2/xq90/922/jNeenP.png)
+
+#  TEAM 03 INFO
+
+ |SR NO|NAME|BRANCH|ROLL NO|
+ |-----|----|------|-------|                        
+ |1|SATISH CHAVAN|CIVIL ENGINEERING|120|
+ |2|SHIVAKUMAR M BANAHATTI|CIVIL ENGINEERING|109|
+ |3|AMHED KAZI|MECHANICAL ENGINEERING|147|
+ |4|SATWIK B NAYAK|CIVIL ENGINEERING|125|
