@@ -8,9 +8,7 @@
 
 ## INTRODUCTION
 
-* Kinetic animals are the movable art modles which has a significant motion on the basis of various mechanisms ,arts,planningetc.
-* These mpdles do perform a specific task and produce desired output by recieving a particular inputs.
-* These modles are designed by various process that includes coding,mechatronics,planning etc.
-* these modules have their own specific uses and mostly used in fields of entertainment and kinetics.
-* Real world animals are represented as kinetic animals.
+* Kinetic animals are the movable art modles which has a significant motion on the basis of various mechanisms ,arts,planningetc.These mpdles do perform a specific task and produce desired output by recieving a particular inputs.
+These modles are designed by various process that includes coding,mechatronics,planning etc.
+These modules have their own specific uses and mostly used in fields of entertainment and kinetics.Real world animals are represented as kinetic animals.
 
