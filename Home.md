@@ -1,5 +1,5 @@
 # KINEMATIC ANIMAL
-### REFERENCE:Cam toys (aka automata) use hand-powered mechanisms 
+### REFERENCE: Cam toys (aka automata) use hand-powered mechanisms 
 |SL NO|COMPONENTS OR PARTS USED ELECTRONIC|COMPONENTOR PARTS USED MECHANICAL| LINKS|
 |-----|-----------------------------------|---------------------------------|------|
 |1||Sketch paper||
@@ -7,6 +7,12 @@
 |3||Craft material(cardstock,formsheet,markers,hotgum)|https://www.instructables.com/Mechanical-Cam-Toys/|
 |4||Flexible PVC tubing 1/4 inside diameter|
 |5||Wood dowels 1/4 diameter|
+|6|12V BATTERIES|
+|7|WIRES|
+|8|MOTOR|
+
+### The below reference model is by manual working model. as we are making it as mechatronics model by adding batteries, wires, and also motors by this we can do it mechatronic model 
+  
 
 ## SKILLS PRACTICE
 * Analysis and abstract modeling
