@@ -23,7 +23,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |5|REMOTE|TAKES INPUT |
  |6|GLUE|JOINS TWO PARTS|
 
-
+![](![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F484559241151355621%2F&psig=AOvVaw0LLZ5rKlU9MTBqM9_JZFvD&ust=1640889013284000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKDIoZHSifUCFQAAAAAdAAAAABAD))
 ## EXTERNAL LINKS
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
