@@ -1,4 +1,5 @@
-# KINEMATIC ANIMAL 
+# KINEMATIC ANIMAL
+### REFERENCE:Cam toys (aka automata) use hand-powered mechanisms 
 |SL NO|COMPONENTS OR PARTS USED ELECTRONIC|COMPONENTOR PARTS USED MECHANICAL| LINKS|
 |-----|-----------------------------------|---------------------------------|------|
 |1||Sketch paper||
