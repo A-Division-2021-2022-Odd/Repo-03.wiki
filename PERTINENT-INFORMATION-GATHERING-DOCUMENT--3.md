@@ -25,8 +25,8 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
 
 
 ## EXTERNAL LINKS
-https://youtu.be/RtX4c42an68
-https://youtu.be/ZkwgiLw8jQE
+* https://youtu.be/RtX4c42an68
+* https://youtu.be/ZkwgiLw8jQE
 
 
 
