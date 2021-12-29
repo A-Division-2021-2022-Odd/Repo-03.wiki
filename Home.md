@@ -1,4 +1,4 @@
-# CAM TOYS USE HAND POWERED MECHANISM
+# KINEMATIC ANIMAL 
 |SL NO|COMPONENTS OR PARTS USED ELECTRONIC|COMPONENTOR PARTS USED MECHANICAL| LINKS|
 |-----|-----------------------------------|---------------------------------|------|
 |1||Sketch paper||
