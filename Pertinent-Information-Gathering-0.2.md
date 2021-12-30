@@ -18,7 +18,7 @@ The goal of our team is to do designs and build kinetic animals using several el
 
 |Sl. No |Project Name|Electrical components|Mechanical components|Mechanism|
 |--------|--------------|------------------------|---------------------------|-------------|
-|1| Camel Automata |Aurdino nano, PCB, servo motors, 3D printed parts| - |The walking stride is long and slow,The angles that leg bones made with each other and with the horizon are depicted for the walk and pace |
+|1| Camel Automata |Aurdino nano,servo motors, 3D printed parts, battery| - |The walking stride is long and slow,The angles that leg bones made with each other and with the horizon are depicted for the walk and pace |
 
 ### Camel Automata
 A camel is an even-toed ungulate in the genus Camelus that bears distinctive fatty deposits known as "humps" on its back. Camels have long been domesticated and, as livestock, they provide food (milk and meat) and textiles (fiber and felt from hair). Camels are working animals especially suited to their desert habitat and are a vital means of transport for passengers and cargo.
