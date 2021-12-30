@@ -1,4 +1,4 @@
-Hu# Team Information
+# Team Information
 |Sl.No|Student Name|Student USN|RollNo|Email|
 |-----|------------|-----------|------|-----|	
 |1|Satwik B Nayak|01FE21BCV026|125|01fe21bcv026@kletech.ac.in|
