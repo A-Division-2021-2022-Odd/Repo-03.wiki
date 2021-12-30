@@ -1,4 +1,4 @@
-#  Team Information
+# Team information
 |Sl.No|Student Name|Student USN|Roll No| E-mail |
 |-----|------------|-----------|-------|--------|
 |1.|Shivakumar M Banahatti| 01FE21BCV010 |109|O1fe21bcv010@kletech.ac.in|
@@ -24,7 +24,9 @@ The goal of our team is to do designs and build kinetic animals using several el
 A camel is an even-toed ungulate in the genus Camelus that bears distinctive fatty deposits known as "humps" on its back. Camels have long been domesticated and, as livestock, they provide food (milk and meat) and textiles (fiber and felt from hair). Camels are working animals especially suited to their desert habitat and are a vital means of transport for passengers and cargo.
 The camel has a digitigrade stance ,large feet to support the animal. The walking stride is long and slow, with the body with the body supported for much of each stride on the two right or two left legs. The angles that leg bones made with each other and with the horizon are depicted for the walk and pace. Camel is the only animal which paces often and never trots.
 
-![1.0 image of camel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybNw0NEVYR1puGeh7a5bkKr23zFSWzsohNA&usqp=CAU)
+![figure 1.0](https://nickcornwell.weebly.com/uploads/5/2/9/6/5296190/14483483586-980867854d-b.jpg)
+![figure 1.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybNw0NEVYR1puGeh7a5bkKr23zFSWzsohNA&usqp=CAU) ![figure 1.2](https://i.etsystatic.com/26379066/r/il/d83a77/3086548637/il_570xN.3086548637_ii9o.jpg)
+
 
 ## Referred websites
  * detsa.org
