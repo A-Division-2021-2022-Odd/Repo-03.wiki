@@ -24,7 +24,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
  |5|REMOTE|TAKES INPUT |
  |6|GLUE|JOINS TWO PARTS|
 
-### CATTERPILLER
+### KINETIC CATTERPILLER
 ![](https://i.ytimg.com/vi/fUl4PJ-Ca2o/maxresdefault.jpg)
 ### KINETIC BIRDS
 ![](https://i.pinimg.com/236x/45/53/9d/45539df83129670f63a3e354a4df82b5.jpg)
