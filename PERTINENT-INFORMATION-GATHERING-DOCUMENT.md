@@ -32,6 +32,7 @@ KINETIC TOYS SYMBOLISES A MOVING ANIMALS.
 ![Alt](https://www.google.com/search?q=kinetic+bird+model&oq=kinetic+bird&aqs=chrome.0.69i59l3j69i57j69i60l2j0i512l2.6658j0j7&client=ms-android-oppo-rvo2&sourceid=chrome-mobile&ie=UTF-8#imgdii=1P5fhOHOVio9nM&imgrc=2zwUK1nPgsQVHM)
 
 ## EXTERNAL LINKS
+![Image](https://images.app.goo.gl/Ed5JjqLjoAZi7gEM7)
 * https://youtu.be/RtX4c42an68
 * https://youtu.be/ZkwgiLw8jQE
 * https://youtu.be/fUl4PJ-Ca2o
