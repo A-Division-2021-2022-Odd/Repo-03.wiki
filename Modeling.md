@@ -26,5 +26,5 @@
 
 ## Bill of materials
 
-![Tech-Flowchart (2) explo](https://user-images.githubusercontent.com/96652828/155376148-058bd240-15a2-4db4-9225-b088df4ddef3.jpg)
+![Tech-Flowchart (2) explo](https://user-images.githubusercontent.com/96652828/155376148-058bd240-15a2-4db4-9225-b088df4ddef3.jpg) .
 
