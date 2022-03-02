@@ -79,3 +79,27 @@
 
 ## BATTERY SIZING:
 
+Number of dc motor used = 1
+
+Load current used = 300mA
+
+FoS=1.2
+
+Required adapter is = 1*300*1.2
+                    = 360mA @12v
+                    = 0.5 A
+
+
+|Voltage rating|current rating|
+|--------------|--------------
+|    12   |300|
+
+After applying FOS as 1.2
+
+|Voltage rating|Current rating|
+|--------------|--------------|
+|     12    |     360      |
+
+## Therefore for our course project we are using 
+
+## 12 v , 0.5A  Adapter
