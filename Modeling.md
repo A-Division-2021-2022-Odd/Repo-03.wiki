@@ -13,6 +13,14 @@
 
 ![2022-02-23 (4) (1)](https://user-images.githubusercontent.com/96652828/155372891-a8a42bb0-77e4-4a8d-87de-ec98c18879ae.jpeg)
 
+## Front view
+
+![2](https://user-images.githubusercontent.com/96652828/156701930-8618782a-3815-4f06-848b-a031c490a717.jpeg)
+
+## Top view
+
+
+
 
 ## Circuit Diagram.
 
