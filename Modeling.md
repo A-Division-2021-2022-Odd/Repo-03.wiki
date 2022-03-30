@@ -22,7 +22,7 @@
 
 ## Circuit Diagram.
 
-![WhatsApp Image 2022-02-23 at 22 24 09](https://user-images.githubusercontent.com/96652828/155373006-15257611-531b-477c-ae50-90e7b57ad3f1.jpeg)
+![WhatsApp Image 2022-02-23 at 22 24 09](https://github.com/A-Division-2021-2022-Odd/Repo-03/blob/main/ckt.png)
 
 
 ## Flow chart
