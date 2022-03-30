@@ -6,7 +6,7 @@
 
 ## Inside view
 
-![WhatsApp Image 2022-02-23 at 22 23 53](https://user-images.githubusercontent.com/96652828/155370042-579c91ed-6318-47cd-ae5c-1e88275cd36a.jpeg)
+![WhatsApp Image 2022-02-23 at 22 23 53](https://github.com/A-Division-2021-2022-Odd/Repo-03/blob/main/comp.png)
 
 
 ## Motion unit
