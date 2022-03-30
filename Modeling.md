@@ -15,7 +15,7 @@
 
 ## Front view
 
-![2](https://user-images.githubusercontent.com/96652828/156701930-8618782a-3815-4f06-848b-a031c490a717.jpeg)
+![2](https://github.com/A-Division-2021-2022-Odd/Repo-03/blob/main/front.png)
 
 ## Top view
 
